@@ -60,7 +60,6 @@ require __DIR__ . '/header.php';
             </a>
         </nav>
     </div>
-    <img src="./images/me3.jpg" class="about-photo" alt="">
 </div>
           </div>
       </div>
