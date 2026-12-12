@@ -5681,6 +5681,11 @@ body:has(.contact-page) .site-header .language-switch a[aria-current="true"] {
         padding: 56px 18px;
     }
 
+    .home-page .about-stage {
+        border-radius: 0;
+        overflow: visible;
+    }
+
     .home-page .about-statement {
         padding: 0;
         font-size: clamp(2.5rem, 11.5vw, 4.75rem) !important;
@@ -5754,7 +5759,7 @@ body:has(.contact-page) .site-header .language-switch a[aria-current="true"] {
     }
 
     .home-page .creative-solid {
-        font-size: clamp(2.5rem, 17vw, 8rem);
+        font-size: clamp(2.5rem, 16.6vw, 8rem);
     }
 
     .home-page .creative-outline {
