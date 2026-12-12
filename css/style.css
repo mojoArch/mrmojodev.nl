@@ -3747,7 +3747,7 @@ body:has(.home-page) .site-header .language-switch a[aria-current="true"] {
 .creative-name {
     color: var(--hero-paper);
 }
-
+    
 .creative-kicker,
 .creative-note {
     color: color-mix(in srgb, var(--hero-paper) 72%, transparent);
@@ -5664,12 +5664,32 @@ body:has(.contact-page) .site-header .language-switch a[aria-current="true"] {
 
 @media (max-width: 760px) {
     .home-page .about-stage > .about-details {
-        grid-template-columns: minmax(0, 1fr) 110px;
-        gap: 14px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding: 0;
     }
 
-    .about-photo {
+    .home-page .about-description {
         width: 100%;
+        max-width: none;
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+
+    .home-page .about-section {
+        padding: 56px 18px;
+    }
+
+    .home-page .about-statement {
+        padding: 0;
+        font-size: clamp(2.5rem, 11.5vw, 4.75rem) !important;
+        line-height: 1.05 !important;
+    }
+
+    .home-page .about-photo {
+        width: min(100%, 260px);
+        justify-self: start;
     }
 }
 
@@ -5713,15 +5733,50 @@ body:has(.contact-page) .site-header .language-switch a[aria-current="true"] {
     }
 
     .home-page .hero-creative {
-        min-height: max(540px, calc(100vh - 64px));
-        min-height: max(540px, calc(100svh - 64px));
+        min-height: 0;
+        height: auto;
         justify-content: space-between;
-        gap: 16px;
-        padding: 24px 18px 28px;
+        gap: 48px;
+        padding: 28px 18px 36px;
     }
 
     .home-page .creative-headline {
         margin: 0;
+        transform: none;
+        font-family: Arial, sans-serif;
+        letter-spacing: -0.055em;
+        line-height: 1;
+    }
+
+    .home-page .creative-line {
+        width: 100%;
+        white-space: nowrap;
+    }
+
+    .home-page .creative-solid {
+        font-size: clamp(2.5rem, 17vw, 8rem);
+    }
+
+    .home-page .creative-outline {
+        font-size: clamp(2.3rem, 15vw, 7rem);
+        margin-top: 0.12em;
+    }
+
+    .home-page .creative-masthead {
+        align-items: flex-start;
+        gap: 16px;
+        font-size: 0.65rem;
+    }
+
+    .home-page .creative-kicker {
+        max-width: 52%;
+        text-align: right;
+    }
+
+    .home-page .creative-footer {
+        min-height: 0;
+        font-size: 0.72rem;
+        line-height: 1.7;
     }
 }
 

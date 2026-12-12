@@ -62,7 +62,6 @@ require __DIR__ . '/header.php';
     </div>
 </div>
           </div>
-      </div>
   </section>
 
 
