@@ -89,7 +89,7 @@
 
       </a>
   </div>
-  <a class="cv-download" href="./downloads/CV.pdf" download>
+  <a class="cv-download" href="./downloads/NazliEroglu.pdf" download>
     <?= t('cv_download') ?> ↓
   </a>
   

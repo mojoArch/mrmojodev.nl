@@ -48,6 +48,7 @@ require __DIR__ . '/header.php';
           <h2 class="about-label"><?= t('about_title') ?></h2>
 
 <p class="about-statement"><?= t('about_statement') ?></p>
+<img class="about-photo" src="./images/me3.jpg" alt="Nazli Eroglu" width="1200" height="1599">
 
 <div class="about-details">
     <div class="about-copy">
